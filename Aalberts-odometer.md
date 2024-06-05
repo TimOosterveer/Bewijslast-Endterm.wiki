@@ -6,6 +6,8 @@ Hier is de [codepen](https://codepen.io/DikkeTimo/pen/JjVrNXL) link
 
 ## Oplossingsrichting
 
+Tijdens mijn research kwam ik erachter dat deze animatie redelijk vaak wordt gebruikt op websites en dat deze website allemaal odometer gebruiken om dit effect te bereiken.
+
 Dit is de oplossingsrichting voor de animatie die niet mogelijk is met plain css, ik heb hiervoor een package gebruikt odometer. 
 
 ```js
