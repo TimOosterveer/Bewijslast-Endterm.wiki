@@ -9,6 +9,10 @@ De nieuwe :is/:has selector, om je css beter leesbaar te maken:
 
 ## [MDN Blog](https://developer.mozilla.org/en-US/blog/)
 
+Color-mix in css, om bijvoorbeeld binnen een kleuren palet in een project een afwijkende kleur te maken door dit te combineren:
+
+[color-mix() css](https://developer.mozilla.org/en-US/blog/color-palettes-css-color-mix/) 
+
 
 ***
 
