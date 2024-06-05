@@ -1,3 +1,5 @@
+Dit is de oplossingsrichting voor de animatie die niet mogelijk is met plain css, ik heb hiervoor een package gebruikt odometer. 
+
 ```js
 import React, { FC, ReactElement } from 'react';
 
