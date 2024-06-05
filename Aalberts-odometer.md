@@ -1,6 +1,8 @@
 ## Codepen 
 
-In eerste instantie heb ik geprobeerd deze animatie werkend te krijgen in een codepen, ik kwam hier echter niet uit en ben ik daarom opzoek gegaan naar een alternatief om deze animatie werken te krijgen. Hier is de [codepen](https://codepen.io/DikkeTimo/pen/JjVrNXL) link
+In eerste instantie heb ik geprobeerd deze animatie werkend te krijgen in een codepen, ik kwam hier echter niet uit en ben ik daarom opzoek gegaan naar een alternatief om deze animatie werken te krijgen. In de codepen heb ik al gebruik moeten maken van javascript om de cijfers op te laten lopen van nul naar het gewenste getal.
+
+Hier is de [codepen](https://codepen.io/DikkeTimo/pen/JjVrNXL) link
 
 ## Oplossingsrichting
 
