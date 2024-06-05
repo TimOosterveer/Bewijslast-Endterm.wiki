@@ -1,6 +1,6 @@
 ## Codepen 
 
-In eerste instantie heb ik geprobeerd deze animatie werkend te krijgen in een codepen, ik kwam hier echter niet uit en ben daarom opzoek gegaan naar een alternatief. Hier is de [codepen](https://codepen.io/DikkeTimo/pen/JjVrNXL) link
+In eerste instantie heb ik geprobeerd deze animatie werkend te krijgen in een codepen, ik kwam hier echter niet uit en ben ik daarom opzoek gegaan naar een alternatief om deze animatie werken te krijgen. Hier is de [codepen](https://codepen.io/DikkeTimo/pen/JjVrNXL) link
 
 ## Oplossingsrichting
 
