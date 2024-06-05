@@ -2,7 +2,9 @@
 
 In eerste instantie heb ik geprobeerd deze animatie werkend te krijgen in een codepen, ik kwam hier echter niet uit en ben daarom opzoek gegaan naar een alternatief. Hier is de [codepen](https://codepen.io/DikkeTimo/pen/JjVrNXL) link
 
-## Dit is de oplossingsrichting voor de animatie die niet mogelijk is met plain css, ik heb hiervoor een package gebruikt odometer. 
+## Oplossingsrichting
+
+Dit is de oplossingsrichting voor de animatie die niet mogelijk is met plain css, ik heb hiervoor een package gebruikt odometer. 
 
 ```js
 import React, { FC, ReactElement } from 'react';
