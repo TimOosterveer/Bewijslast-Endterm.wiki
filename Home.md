@@ -1,1 +1,1 @@
-Welcome to the Sociaal-Domein wiki!
+Welcome to the Endterm wiki!
