@@ -1,4 +1,4 @@
-## Codepen 
+## Knelpunt Codepen 
 
 In eerste instantie heb ik geprobeerd deze animatie werkend te krijgen in een codepen met css, ik kwam hier echter niet uit en ben ik daarom opzoek gegaan naar een alternatief voor deze animatie. De knelpunten waar ik tegen aanliep tijdens het maken van deze animatie zijn, met alleen css is dit niet mogelijk, de cijfers moeten oplopen (onder naar boven) en meerdere cijfers moeten naast elkaar animeren. 
 
