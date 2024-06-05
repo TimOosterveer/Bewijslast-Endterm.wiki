@@ -21,3 +21,7 @@ Color-mix in css, om bijvoorbeeld binnen een kleuren palet in een project een af
 Scroll driven animation met css, helaas niet nog supported maar dit zal een gamechanger zijn:
 
 [Scroll driven animation css](https://www.youtube.com/watch?v=UmzFk68Bwdk)
+
+Image overlay met border-image property in css:
+
+[image-overlay](https://www.youtube.com/watch?v=NwnZU6mWJkk)
