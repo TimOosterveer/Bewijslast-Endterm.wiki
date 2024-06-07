@@ -25,3 +25,11 @@ Scroll driven animation met css, helaas niet nog supported maar dit zal een game
 Image overlay met border-image property in css:
 
 [image-overlay](https://www.youtube.com/watch?v=NwnZU6mWJkk)
+
+
+***
+
+## Css Day
+
+[CssDayFeatures.pdf](https://github.com/user-attachments/files/15743145/CssDayFeatures.pdf)
+
